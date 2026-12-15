@@ -516,3 +516,21 @@ body.nav-open .hdr .burger span,body.nav-open .hdr:not(.sc) .burger span{backgro
 @media (max-width:768px){
   .matricula{flex-direction:column;align-items:center;gap:.4rem;text-align:center;margin:-.4rem auto 1.6rem;max-width:300px}
 }
+
+/* ---------- El estudio (fotos reales del espacio) ---------- */
+.estudio{background:#fff}
+.estudio-lead{margin-top:1.1rem;color:var(--muted)}
+.estudio-galeria{display:grid;grid-template-columns:9fr 16fr 9fr;gap:1.2rem;align-items:start}
+.ef{margin:0;border-top:3px solid var(--taupe);box-shadow:0 26px 50px -30px rgba(0,0,0,.45)}
+.ef img{width:100%;object-fit:cover}
+.ef-v img{aspect-ratio:3/4}
+.ef-h img{aspect-ratio:4/3}
+.estudio-pie{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:1rem 2.4rem;margin-top:2.8rem}
+.estudio-datos{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem 1.8rem;font-size:.92rem;font-weight:600;color:var(--carbon)}
+.estudio-datos li{display:flex;align-items:center;gap:.5rem}
+.estudio-datos i{color:var(--taupe);font-size:1.15rem}
+@media (max-width:768px){
+  .estudio-galeria{grid-template-columns:1fr 1fr;gap:.8rem}
+  .ef-h{grid-column:1/-1;order:-1}
+  .estudio-pie{flex-direction:column;margin-top:2.2rem}
+}
